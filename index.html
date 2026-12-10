@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алексей Громов | Персональный тренер</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000000;
+      color: white;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: #2e2d2d;
+    }
+    header h1 {
+      font-size: 48px;
+      margin: 0 0 10px;
+      color: #0068bd;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  flex: 1;
+  min-width: 220px;
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 12px;
+    display: flex;
+  flex-direction: column;
+}
+.card h3 {
+  color: #0068bd;
+  margin-top: 0;
+}
+.price {
+  font-size: 24px;
+  font-weight: bold;
+    margin-top: auto;
+}
+.btn {
+  display: inline-block;
+  background: #0068bd;
+  color: white;
+  padding: 16px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+}
+.btn:hover {
+  background: #0080e8;
+}
+.contacts {
+  text-align: center;
+}
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #2e2d2d;
+  color: #aaa;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+th {
+  color: #0068bd;
+}
+  @media (max-width: 600px) {
+  header {
+    padding: 50px 20px;
+  }
+  header h1 {
+    font-size: 32px;
+  }
+  section {
+    padding: 30px 20px;
+  }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Алексей Громов</h1>
+    <p>Персональный тренер. Сила начинается с первого шага.</p>
+  </header>
+
+  <section>
+    <h2>Обо мне</h2>
+    <p>Меня зовут Алексей Громов, мне 25 лет, 12 лет из которых я отдал залу, поэтому я знаю что и как делать. Я помогу вам настроить питание, выстроить план тренировок и расскажу полезные фишки.</p>
+  </section>
+  <section>
+  <h2>Услуги</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Персональная тренировка</h3>
+      <p>Занятие один на один с индивидуальной программой.</p>
+      <p class="price">2000 ₽</p>
+    </div>
+    <div class="card">
+      <h3>Групповая тренировка</h3>
+      <p>Занятие в мини-группе до 5 человек.</p>
+      <p class="price">800 ₽</p>
+    </div>
+    <div class="card">
+      <h3>План питания</h3>
+      <p>Рацион под вашу цель на месяц.</p>
+      <p class="price">3000 ₽</p>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Расписание</h2>
+  <table>
+    <tr>
+      <th>День</th>
+      <th>Время</th>
+      <th>Занятие</th>
+    </tr>
+    <tr>
+      <td>Понедельник</td>
+      <td>18:00</td>
+      <td>Групповая тренировка</td>
+    </tr>
+    <tr>
+      <td>Среда</td>
+      <td>19:00</td>
+      <td>Персональные занятия</td>
+    </tr>
+    <tr>
+      <td>Пятница</td>
+      <td>18:00</td>
+      <td>Групповая тренировка</td>
+    </tr>
+  </table>
+</section>
+<section class="contacts">
+  <h2>Запись на тренировку</h2>
+  <p>Напишите мне, и мы подберём удобное время.</p>
+  <a class="btn" href="#">Записаться</a>
+</section>
+<footer>
+  <p>© 2026 Алексей Громов. Персональный тренер.</p>
+</footer>
+</body>
+</html>
